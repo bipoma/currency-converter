@@ -44,21 +44,8 @@ import requests
 └── test_currency.py   <- python script for testing code from currency.py
 ```
 
-## ✨ Contribution
-
-Contributions, issues, and feature requests are welcome!
-
-To contribute to this project, see the GitHub documentation on **[creating a pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request)**.
-
 
 ## 👏 Support
 
 Give a ⭐️ if you like this project!
 
-
-## 👩‍💻 Author
-Leah Nguyen
-
-___________________________________
-
-<p>&copy; 2021 Leah Nguyen</p>
